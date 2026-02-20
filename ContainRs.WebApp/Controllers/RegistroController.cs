@@ -1,7 +1,6 @@
 ﻿using ContainRs.Application.Repositories;
 using ContainRs.Application.UseCases;
 using ContainRs.Domain.Models.ValuesObjects;
-using ContainRs.WebApp.Data;
 using ContainRs.WebApp.Models.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
