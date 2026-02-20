@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.10.35122.118
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11512.155 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainRs.WebApp", "ContainRs.WebApp\ContainRs.WebApp.csproj", "{B2F7B22C-C242-4DCC-A809-BB65AAC41290}"
 EndProject
@@ -15,6 +15,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainRs.Domain", "ContainRs.Domain\ContainRs.Domain.csproj", "{99452329-4768-4BC0-A58D-F6FFB1E8A236}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainRs.Application", "ContainRs.Application\ContainRs.Application.csproj", "{5DA920B4-6596-4686-9F10-BF18669B23C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContainRs.Data", "ContainRs.Data\ContainRs.Data.csproj", "{DBDF71F7-513D-49AE-8C22-42F8E649D158}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -38,6 +40,10 @@ Global
 		{5DA920B4-6596-4686-9F10-BF18669B23C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5DA920B4-6596-4686-9F10-BF18669B23C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5DA920B4-6596-4686-9F10-BF18669B23C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBDF71F7-513D-49AE-8C22-42F8E649D158}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBDF71F7-513D-49AE-8C22-42F8E649D158}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBDF71F7-513D-49AE-8C22-42F8E649D158}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBDF71F7-513D-49AE-8C22-42F8E649D158}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
